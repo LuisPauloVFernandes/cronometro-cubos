@@ -11,10 +11,10 @@ instaladores. **Não é preciso ter Java instalado** (vai incluído).
 
 | Sistema | Ficheiro |
 |---|---|
-| Windows | `Cronómetro de Cubos-<versão>.exe` — instalador (não precisa de administrador; cria atalhos no menu Iniciar e no ambiente de trabalho) |
+| Windows | `Cronometro.de.Cubos-<versão>.exe` — instalador (não precisa de administrador; cria atalhos no menu Iniciar e no ambiente de trabalho) |
 | Windows | `CronometroCubos-<versão>-windows-portatil.zip` — descompactar e abrir `Cronómetro de Cubos.exe` |
 | Ubuntu, Debian, Mint | `cronometro-cubos_<versão>_amd64.deb` — `sudo apt install ./cronometro-cubos_*.deb` |
-| Fedora, openSUSE | `cronometro-cubos-<versão>.x86_64.rpm` — `sudo dnf install ./cronometro-cubos-*.rpm` |
+| Fedora, openSUSE | `cronometro-cubos-<versão>-1.x86_64.rpm` — `sudo dnf install ./cronometro-cubos-*.rpm` |
 | Linux (qualquer) | `CronometroCubos-<versão>-linux-portatil.tar.gz` — descompactar e abrir `Cronometro de Cubos/bin/Cronometro de Cubos` |
 
 Os instaladores são construídos automaticamente pelo GitHub (`.github/workflows/instaladores.yml`) quando
