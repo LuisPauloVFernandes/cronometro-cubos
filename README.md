@@ -4,7 +4,33 @@ Cronómetro de desktop (Java 21 + JavaFX 21) para as modalidades oficiais da WCA
 
 Desenvolvido por **LPF** (Cubing LPF), 2026. Projeto de código aberto com a [licença MIT](LICENSE).
 
-**Requisitos:** Java 21 (JDK) e Maven. O JavaFX é descarregado pelo Maven.
+## Instalar
+
+Na página [Releases](https://github.com/LuisPauloVFernandes/cronometro-cubos/releases) estão os
+instaladores. **Não é preciso ter Java instalado** (vai incluído).
+
+| Sistema | Ficheiro |
+|---|---|
+| Windows | `Cronómetro de Cubos-<versão>.exe` — instalador (não precisa de administrador; cria atalhos no menu Iniciar e no ambiente de trabalho) |
+| Windows | `CronometroCubos-<versão>-windows-portatil.zip` — descompactar e abrir `Cronómetro de Cubos.exe` |
+| Ubuntu, Debian, Mint | `cronometro-cubos_<versão>_amd64.deb` — `sudo apt install ./cronometro-cubos_*.deb` |
+| Fedora, openSUSE | `cronometro-cubos-<versão>.x86_64.rpm` — `sudo dnf install ./cronometro-cubos-*.rpm` |
+| Linux (qualquer) | `CronometroCubos-<versão>-linux-portatil.tar.gz` — descompactar e abrir `Cronometro de Cubos/bin/Cronometro de Cubos` |
+
+Os instaladores são construídos automaticamente pelo GitHub (`.github/workflows/instaladores.yml`) quando
+se publica uma versão nova com uma etiqueta: `git tag v0.1.0` e `git push origin v0.1.0`.
+
+Para construir à mão (JDK 25 ou mais recente, com o `jpackage`):
+
+- Windows: `powershell -File packaging\windows.ps1` (versão portátil) ou `-Type exe` (precisa do WiX Toolset).
+- Linux: `packaging/linux.sh` (versão portátil), `deb` (precisa do `fakeroot`) ou `rpm` (precisa do `rpmbuild`).
+
+O resultado fica em `target/instaladores`. Os ícones (`packaging/icon.ico` e `icon.png`) geram-se a partir
+do desenho da app com a classe `IconExport`.
+
+## Desenvolver
+
+**Requisitos:** Java 21 ou mais recente (JDK) e Maven. O JavaFX é descarregado pelo Maven.
 
 ## Modalidades
 

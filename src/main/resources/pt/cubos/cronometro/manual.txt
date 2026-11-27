@@ -131,6 +131,12 @@ O botão **Coleção** abre o catálogo dos seus cubos: **Nome do cubo | Secçã
 - **F1**: abrir este manual.
 - No 3D: **arrastar** roda o puzzle; **duplo clique** repõe a vista.
 
+# Instalar e atualizar
+- Os instaladores estão na página **Releases** do projeto no GitHub (github.com/LuisPauloVFernandes/cronometro-cubos). Não é preciso ter Java instalado.
+- **Windows:** o instalador **.exe** não precisa de administrador e cria atalhos no menu Iniciar (pasta **Cubing LPF**) e no ambiente de trabalho. Há também uma versão **portátil (.zip)**: descompacte e abra **Cronómetro de Cubos.exe**.
+- **Linux:** pacote **.deb** (Ubuntu, Debian, Mint), **.rpm** (Fedora, openSUSE) ou a versão portátil **.tar.gz**.
+- Para **atualizar**, instale a versão nova por cima: os tempos e a coleção ficam guardados na sua pasta pessoal e não se perdem.
+
 # Dados e cópias de segurança
 - Os tempos ficam em **%USERPROFILE%\.cronometro-cubos\tempos.tsv** e a coleção em **colecao.tsv**, na mesma pasta.
 - Para fazer uma cópia de segurança, copie a pasta **.cronometro-cubos**.
